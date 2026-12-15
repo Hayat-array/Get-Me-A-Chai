@@ -1,7 +1,7 @@
 import React from 'react'
 import PaymentPage from '@/components/PaymentPage'
 import { notFound } from "next/navigation"
-import connectDb from '@/db/connectDb'
+import connectDb from '@/db/connectDB'
 import User from '@/models/User'
 const Username = async ({ params }) => {
 

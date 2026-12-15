@@ -2,7 +2,7 @@ import NextAuth from 'next-auth'
 import GoogleProvider from 'next-auth/providers/google'
 import GitHubProvider from "next-auth/providers/github"
 import mongoose from "mongoose"
-import connectDb from '@/db/connectDb'
+import connectDb from '@/db/connectDB'
 import User from '@/models/User'
 
 export const authoptions = NextAuth({
@@ -52,7 +52,7 @@ export { authoptions as GET, authoptions as POST }
 // // import EmailProvider from 'next-auth/providers/email'
 // import GitHubProvider from "next-auth/providers/github";
 // import mongoose from "mongoose";
-// import connectDb from '@/db/connectDb';
+// import connectDb from '@/db/connectDB';
 // import User from '@/models/User';
 // import Payment from '@/models/Payment';
  

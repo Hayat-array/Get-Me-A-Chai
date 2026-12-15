@@ -17,7 +17,7 @@
 //   }
 // };
 import { NextResponse } from "next/server";
-import connectDb from "@/db/connectDb";
+import connectDb from "@/db/connectDB";
 import Payment from "@/models/Payment";
 import User from "@/models/User";
 
